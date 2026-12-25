@@ -22,7 +22,7 @@
     "url": "https://github.com/ipfs/ipfs-check/issues"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.1.8",
+    "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.1.8"
   }
 }
